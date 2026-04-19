@@ -3,7 +3,6 @@ import { ActionsProvider } from '@/context/ActionsContext';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import PersonenPage from '@/pages/PersonenPage';
 import TerminbuchungPage from '@/pages/TerminbuchungPage';
@@ -17,7 +16,7 @@ export default function App() {
         <ActionsProvider>
           <Routes>
             <Route element={<Layout />}>
-              <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+              <Route index element={<DashboardOverview />} />
               <Route path="personen" element={<PersonenPage />} />
               <Route path="terminbuchung" element={<TerminbuchungPage />} />
               <Route path="admin" element={<AdminPage />} />
