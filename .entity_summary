@@ -1,0 +1,2 @@
+- Personen (personen): vorname[string/text], nachname[string/text], email[string/email], telefon[string/tel], rolle[lookup/select], notizen[string/textarea]
+- Terminbuchung (terminbuchung): interessent_vorname[string/text], interessent_nachname[string/text], interessent_email[string/email], interessent_telefon[string/tel], wunschdatum[date/datetimeminute], dauer[lookup/select], strasse[string/text], hausnummer[string/text], plz[string/text], stadt[string/text], ort_geo[geo], betreff[string/text], nachricht[string/textarea]
